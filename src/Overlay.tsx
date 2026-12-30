@@ -19,7 +19,7 @@ export default function Overlay() {
     return (
     <div className='row navbar'>
         <div className={`menu-wrapper ${isActive ? 'expanded':''}`}>
-            <button onClick= {() => setIsActive(!isActive)} className='circular-button' aria-label="Toggle menu">
+            <button onClick= {() => setIsActive(!isActive)} className='circular button' aria-label="Toggle menu">
                     <Menu/>
             </button>
             <div className={`row expandedbar ${isActive ? 'expanded':''}`}>
@@ -30,13 +30,13 @@ export default function Overlay() {
             </div>
         </div>
         <p>{title}</p>
-        <button className='circular-button' aria-label="Toggle light/dark mode">
+        <button className='circular button' aria-label="Toggle light/dark mode">
             <Sun/>
         </button>
-        <button className='circular-button' aria-label="Toggle sound">
+        <button className='circular button' aria-label="Toggle sound">
             <Volume2/>
         </button>
-        <button className='circular-button' aria-label="Toggle sound">
+        <button className='circular button' aria-label="Toggle sound">
             <Duck/>
         </button>
     </div>

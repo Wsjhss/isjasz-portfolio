@@ -68,7 +68,7 @@
 }
 
 @media (min-width: 56em) and (hover:hover) {
-  .menu-wrapper:hover .circular-button { /*only when expanded*/
+  .menu-wrapper:hover .circular.button { /*only when expanded*/
     transition:
       border-radius 0.5s;
     border-radius: 2em 0 0 2em;
@@ -84,7 +84,7 @@
 }
 
 @media (width<56em), (hover:none) {
-  .menu-wrapper.expanded .circular-button { /*only when expanded*/
+  .menu-wrapper.expanded .circular.button { /*only when expanded*/
     transition:
       border-radius 0.5s;
     border-radius: 2em 0 0 2em;
