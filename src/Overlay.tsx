@@ -1,9 +1,5 @@
 import { useState } from 'react'
-import { useLocation } from 'react-router';
-import Home from './Home.tsx';
-import About from './About.tsx';
-import Projects from './Projects.tsx';
-import Art from './Art.tsx';
+import { useLocation, Link } from 'react-router';
 
 import {Menu, Sun, Volume2, Duck} from 'lucide-react';
 import "./css/Overlay.css"
@@ -11,18 +7,28 @@ import "./css/Overlay.css"
 export default function Overlay() {
     const location = useLocation();
     const pageTitles: Record<string,string> = {
-        "/": "H O M E",
-        "/projects": "P R O J E C T S",
-        "/art": "A R T",
-        "/about": "A B O U T",
+        "/": "HOME",
+        "/projects": "PROJECTS",
+        "/art": "ART",
+        "/about": "ABOUT",
     }
     const title= pageTitles[location.pathname] ?? " ";
+
+    const [isActive, setIsActive]= useState(false);
   
     return (
     <div className='row navbar'>
-        <button className='circular-button' aria-label="Toggle menu">
-            <Menu/>
-        </button>
+        <div className={`menu-wrapper ${isActive ? 'expanded':''}`}>
+            <button onClick= {() => setIsActive(!isActive)} className='circular-button' aria-label="Toggle menu">
+                    <Menu/>
+            </button>
+            <div className={`row expandedbar ${isActive ? 'expanded':''}`}>
+                <Link className="invis-link" to="/">Home</Link>
+                <Link className="invis-link" to="/about">About</Link>
+                <Link className="invis-link" to="/projects">Projects</Link>
+                <Link className="invis-link" to="/art">Art</Link>
+            </div>
+        </div>
         <p>{title}</p>
         <button className='circular-button' aria-label="Toggle light/dark mode">
             <Sun/>

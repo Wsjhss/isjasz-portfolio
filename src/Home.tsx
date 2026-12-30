@@ -13,7 +13,8 @@ export default function Home() {
           <h1>
             Hi! I'm Jasmine <img src={placeholder} className='inline'/>
           </h1>
-          <h2>illustrator, animator, and developer</h2>
+          illustrator, animator, and developer
+          <br></br><br></br>
           <p><button>Email</button> <img src={placeholder} className='inline'/></p>
         </div>
         <div className="grid-container">
