@@ -3,13 +3,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Jua&display=swap');
 
 :root {
-  --text: #201e25;
-  --bg: #eee8e3;
+  --text: rgb(32, 30, 37);
+  --opac: rgba(188, 171, 157, 0.5);
+  --bg: rgb(238, 232, 227);
   --accent: #9dc6d5;
-  --accent-hover: #73a8c6;
+  --accent-hover: #82c0c6;
 
   --font: 'Winky Rough', sans-serif;
   --heading: 'Jua', sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
 
   color-scheme: light dark;
   color: var(--text);
@@ -21,9 +23,10 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #daebeb;
-    --bg: #3a424f;
-    --accent: #476f87;
+    --text: rgb(218, 235, 235);
+    --opac: rgba(14, 16, 28, 0.5);
+    --bg: rgb(58, 66, 79);
+    --accent: #487a98;
     --accent-hover: #315489;
   }
 }
@@ -84,8 +87,6 @@ footer {
 .column {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
   gap: 0.5em;
 }
 
@@ -112,7 +113,7 @@ footer {
 /* maybe deprecated */
 .margining {
   padding: 2em 3em;
-  padding-top: 4em;
+  padding-top: 5em;
 
   @media (min-width: 56em) {
     margin-left: 4em;
@@ -122,4 +123,27 @@ footer {
     padding-top: 1em;
     padding-bottom: 1em;
   }
+}
+
+.comic-border1 {
+  border: 0.15em solid var(--text);
+  border-width: 3px 3px 5px 5px;
+  border-radius:1% 95% 1% 95%/95% 2% 92% 3%;
+}
+
+.comic-border2 {
+  border: 0.15em solid var(--text);
+  border-width: 3px 4px 3px 5px;
+  border-radius:95% 1% 92% 2%/2% 95% 3% 95%;
+}
+
+.divider {
+  width: 90%;
+  align-self: center;
+  padding-bottom: 0.3em;
+  transform: rotate(-1deg);
+}
+
+.divider path {
+  fill: var(--text);
 }
