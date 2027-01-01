@@ -8,6 +8,10 @@
   --bg: rgb(238, 232, 227);
   --accent: #9dc6d5;
   --accent-hover: #82c0c6;
+  --stick1: rgb(253, 196, 121);
+  --stick2: rgb(129, 217, 220);
+  --light: white;
+  --dark: rgb(32, 30, 37);
 
   --font: 'Winky Rough', sans-serif;
   --heading: 'Jua', sans-serif;
@@ -28,6 +32,10 @@
     --bg: rgb(58, 66, 79);
     --accent: #487a98;
     --accent-hover: #315489;
+    --stick1: rgb(233, 147, 90);
+    --stick2: rgb(123, 190, 176);
+    --light: var(--text);
+    --dark: rgb(16, 16, 17);
   }
 }
 
@@ -45,8 +53,6 @@ h1 {
   font-weight: 500;
   margin-bottom: 0.3em;
 }
-
-h2 {font-weight: 300;}
 
 p {
   padding: 1% 0;
@@ -140,7 +146,6 @@ footer {
 .divider {
   width: 90%;
   align-self: center;
-  padding-bottom: 0.3em;
   transform: rotate(-1deg);
 }
 
