@@ -1,7 +1,16 @@
-// - Programming: Python, Java, C#, C++, C, React, JavaScript/Typescript, HTML/CSS, Bash, SQL, Gherkin
-// - Data & ML: TensorFlow, Keras, scikit-learn, MLflow, PySpark, Databricks, Snowflake, Jupyter
-// - Game & Design: Unity, Unreal engine, Godot, Blender, FreeCAD, Blockbench, Figma, Photoshop
-// - Dev Tools: Git, GitHub, GitLab, VS Code, IntelliJ, Eclipse, Confluence
+import {
+    SiItchdotio,
+    SiArtstation,
+    SiYoutube,
+    SiTumblr,
+    SiBluesky,
+} from 'react-icons/si';
+
+import {MdEmail} from 'react-icons/md';
+import {FaTwitter} from "react-icons/fa";
+import { RiInstagramFill } from "react-icons/ri";
+
+import {VGenIcon, InprntIcon} from '../assets/icon+assets.tsx'
 
 export const skills = [
     {   id: 0,
@@ -40,60 +49,67 @@ export const experiences = [
     },
 ]
 
-export const career_interests = ['Game Development', 'Technical Art', 'Front-End Development', 'UI/UX', 'Graphic Design', 'Data Science', 'Data Visualization']
-export const side_quests = ['Games!', 'Drawing', 'Making Comics', 'Musicals', 'Ping Pong', 'Skateboarding']
-export const game_collection = ['Hades', 'Hades II', 'Disco Elysium', 'Spiritfarer', 'In Stars and Time', 'Potion Craft']
+export const career_interests = ['Game Development', 'Technical Art', 'Front-End Development', 'UI/UX', 'Graphic Design', 'Data Science', 'Data Visualization', 'Illustration']
+export const side_quests = ['Games!', 'Boba', 'Drawing', 'Making Comics', 'Musicals', 'Ping Pong', 'Skateboarding']
+export const game_collection = [
+    {name: 'Hades', app_id:'1145360'},
+    {name: 'Hades II', app_id:'1145350', override:"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/91ac334a2c137d08968ccc0bc474a02579602100/header.jpg"},
+    {name: 'Spiritfarer', app_id:'972660'},
+    {name: 'In Stars and Time', app_id:'1677310'},
+    {name: 'Potion Craft', app_id:'1210320'},
+    {name: 'Disco Elysium', app_id:'632470'},
+]
 
 export const links = [
     {   id: 0,
         title: "Email",
         url: 'mailto:isjasz.art@gmail.com',
-        icon:''
-    },
-    {   id: 1,
-        title: "Itch.io",
-        url: 'https://isjasz.itch.io/',
-        icon:''
-    },
-    {   id: 2,
-        title: "ArtStation",
-        url: 'https://www.artstation.com/isjasz',
-        icon:''
+        icon: MdEmail
     },
     {   id: 3,
         title: "VGen",
         url: 'https://vgen.co/isjasz',
-        icon:''
+        icon: VGenIcon
     },
     {   id: 4,
         title: "INPRNT",
         url: 'https://www.inprnt.com/gallery/isjasz/',
-        icon:''
+        icon: InprntIcon
+    },
+    {   id: 1,
+        title: "Itch.io",
+        url: 'https://isjasz.itch.io/',
+        icon: SiItchdotio
+    },
+    {   id: 2,
+        title: "ArtStation",
+        url: 'https://www.artstation.com/isjasz',
+        icon: SiArtstation
     },
     {   id: 5,
         title: "Twitter",
         url: 'https://x.com/isjaszzz',
-        icon:''
+        icon: FaTwitter
     },
     {   id: 6,
         title: "YouTube",
         url: 'https://www.youtube.com/channel/UCg9OmJ9i1qej6KmzJ6YgdNw',
-        icon:''
+        icon: SiYoutube
     },
     {   id: 7,
         title: "Instagram",
         url: 'https://www.instagram.com/isjasz_/',
-        icon:''
+        icon: RiInstagramFill
     },
     {   id: 8,
         title: "Tumblr",
         url: 'https://www.tumblr.com/blog/isjasz',
-        icon:''
+        icon: SiTumblr
     },
     {   id: 9,
-        title: "BlueSky",
+        title: "Bluesky",
         url: 'https://bsky.app/profile/isjasz.bsky.social',
-        icon:''
+        icon: SiBluesky
     },
 ]
 
@@ -101,16 +117,16 @@ export const radial_graph = [
     {   name: 'Commitment to the Bit',
         stat: 5
     },
-    {   name: 'Spice Tolerance',
-        stat: 3
-    },
     {   name: 'Bubble Tea',
         stat: 6
+    },
+    {   name: 'Whimsy',
+        stat: 4
     },
     {   name: 'Time',
         stat: 1
     },
-    {   name: 'Whimsy',
-        stat: 4
+    {   name: 'Spice Tolerance',
+        stat: 3
     },
 ]

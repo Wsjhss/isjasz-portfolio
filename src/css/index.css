@@ -68,7 +68,7 @@ footer {
   justify-content: center;
   gap: 0.5em;
   text-align: center;
-  padding-bottom: 1rem;
+  padding: 1.5rem;
 }
 
 .invis-link {
@@ -116,7 +116,6 @@ footer {
   background-color: var(--accent-hover);
 }
 
-/* maybe deprecated */
 .margining {
   padding: 2em 3em;
   padding-top: 5em;
@@ -151,4 +150,26 @@ footer {
 
 .divider path {
   fill: var(--text);
+}
+
+.img-wrapper {
+  overflow: hidden;
+}
+
+.cover-img {
+  width: 100%;
+  object-fit: cover;
+  transition: scale 0.3s;
+}
+
+.cover-img:hover {
+  scale: 1.05;
+}
+
+.hov-downy:hover{
+  transform:translateY(0.3em);
+}
+
+.shadow {
+    filter: drop-shadow(0.5em 0.8em 0px var(--dark));
 }

@@ -1,7 +1,7 @@
-import { useState } from 'react'
 import './css/Home.css'
-import {MdEmail} from 'react-icons/md';
-import { FaTwitter, FaInstagram } from "react-icons/fa";
+import { MdEmail } from 'react-icons/md';
+import { FaTwitter } from "react-icons/fa";
+import { RiInstagramFill } from "react-icons/ri";
 
 
 export default function Footer() {
@@ -15,7 +15,7 @@ export default function Footer() {
             <FaTwitter/>
         </a>
         <a href="https://instagram.com/isjasz_" className='circular button' aria-label="Instagram">
-            <FaInstagram/>
+            <RiInstagramFill/>
         </a>
       </div>
       &copy; 2026 isjasz
